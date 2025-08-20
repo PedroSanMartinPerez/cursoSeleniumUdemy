@@ -1,0 +1,13 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+# Ignorar archivos de configuración de IntelliJ IDEA
+.idea/
+*.iml
+
+# Ignorar dependencias descargadas por Maven
+/target/
+
+# Ignorar archivos del sistema
+.DS_Store
+Thumbs.db
